@@ -1,0 +1,7 @@
+{
+  "package": "climb-jump-tower-script",
+  "target": "Climb and Jump Tower",
+  "version": "v2.7.6",
+  "arch": "x86_64",
+  "salt": "db8d82"
+}
